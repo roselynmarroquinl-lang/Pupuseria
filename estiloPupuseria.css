@@ -1,0 +1,179 @@
+
+:root {
+    --main-bg: #a6d4e9;
+    --container-bg: #ffffff;
+    --soft-pink: #fce4ec;
+    --border-pink: #f8bbd0;
+    --accent-pink: #d81b60;
+    --gold-accent: #d4af37;
+    --text-dark: #5d4037;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--main-bg);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    font-size: 13px;
+    position: relative;
+    min-height: 100vh;
+    overflow-x: hidden; 
+}
+
+body::before {
+    content: "";
+    position: fixed; 
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 250px; 
+    height: 500px;
+    background-image: url("pupusa1.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left center;
+    z-index: -1; 
+}
+
+
+body::after {
+    content: "";
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 250px;
+    height: 500px;
+    background-image: url("pupusa2.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right center;
+    z-index: -1;
+}
+
+.container {
+    background: var(--container-bg);
+    width: 100%;
+    max-width: 800px;
+    padding: 15px 25px;
+    border-radius: 30px;
+    border: 3px dashed var(--border-pink);
+    box-shadow: 0 8px 25px rgba(248, 187, 208, 0.2);
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    color: var(--accent-pink);
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    background: var(--soft-pink);
+    padding: 8px 15px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.full-width { grid-column: 1 / span 2; }
+
+label {
+    font-weight: bold;
+    font-size: 11px;
+    margin-bottom: 2px;
+    color: var(--text-dark);
+}
+
+input[type="text"], 
+input[type="number"], 
+select {
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+input[type="submit"] {
+    background: linear-gradient(to bottom, #f48fb1, #ad1457);
+    color: white;
+    padding: 8px 25px;
+    border: 2px solid var(--gold-accent);
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 5px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+}
+
+th {
+    background-color: #f06292;
+    color: white;
+    padding: 6px;
+    font-size: 11px;
+}
+
+td {
+    padding: 5px;
+    font-size: 12px;
+    border-bottom: 1px solid var(--soft-pink);
+    background: white;
+}
+
+.recibo-box {
+    background: #fff9fb;
+    border: 1px solid var(--border-pink);
+    padding: 10px;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+hr {
+    border: 0.5px dashed var(--border-pink);
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    background: var(--soft-pink);
+    color: var(--accent-pink);
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+.logo-redondo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px;
+    border: 2px solid var(--border-pink);
+}
